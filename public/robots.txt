@@ -1,7 +1,7 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://shinigamy19.tech/sitemap-index.xml
+Sitemap: https://shinigamy19.dev/sitemap-index.xml
 
 # Disallow admin/private paths
 Disallow: /.archive/

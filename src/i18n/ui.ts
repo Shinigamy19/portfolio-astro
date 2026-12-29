@@ -56,10 +56,10 @@ export const ui = {
     "footer.rights": "Todos los derechos reservados.",
     "webkit.title": "Webkit del Portafolio",
     "webkit.description":
-      "Referencia del design system — tokens, iconos y componentes usados por shinigamy19.tech",
+      "Referencia del design system — tokens, iconos y componentes usados por shinigamy19.dev",
     "webkit.back": "Volver al portafolio",
     "webkit.subtitle":
-      "Referencia del design system — tokens, iconos y componentes que usa shinigamy19.tech",
+      "Referencia del design system — tokens, iconos y componentes que usa shinigamy19.dev",
     "webkit.meta":
       "{icons} iconos · {tags} etiquetas de proyecto · {groups} grupos de habilidades — todo renderizado desde fuentes de datos en vivo, nunca una lista duplicada.",
     "webkit.section.colors": "Tokens de color",
@@ -174,7 +174,7 @@ export const ui = {
     "webkit.footer.generated":
       "Generado desde fuentes de datos del portafolio · No es un archivo de diseño separado",
     "webkit.footer.staticRef": "Referencia estática ·",
-    "webkit.footer.backHome": "Volver a shinigamy19.tech",
+    "webkit.footer.backHome": "Volver a shinigamy19.dev",
   },
   en: {
     "nav.experience": "Experience",
@@ -225,10 +225,10 @@ export const ui = {
     "footer.rights": "All rights reserved.",
     "webkit.title": "Portfolio Webkit",
     "webkit.description":
-      "Design system reference — tokens, icons, and components used by shinigamy19.tech",
+      "Design system reference — tokens, icons, and components used by shinigamy19.dev",
     "webkit.back": "Back to portfolio",
     "webkit.subtitle":
-      "Design system reference — tokens, icons, and components used by shinigamy19.tech",
+      "Design system reference — tokens, icons, and components used by shinigamy19.dev",
     "webkit.meta":
       "{icons} icons · {tags} project tags · {groups} skill groups — all rendered from live data sources, never a duplicated list.",
     "webkit.section.colors": "Color tokens",
@@ -343,7 +343,7 @@ export const ui = {
     "webkit.footer.generated":
       "Generated from portfolio data sources · Not a separate design file",
     "webkit.footer.staticRef": "Static reference ·",
-    "webkit.footer.backHome": "Back to shinigamy19.tech",
+    "webkit.footer.backHome": "Back to shinigamy19.dev",
   },
   pt: {
     "nav.experience": "Experiência",
@@ -394,10 +394,10 @@ export const ui = {
     "footer.rights": "Todos os direitos reservados.",
     "webkit.title": "Webkit do Portfólio",
     "webkit.description":
-      "Referência do design system — tokens, ícones e componentes usados por shinigamy19.tech",
+      "Referência do design system — tokens, ícones e componentes usados por shinigamy19.dev",
     "webkit.back": "Voltar ao portfólio",
     "webkit.subtitle":
-      "Referência do design system — tokens, ícones e componentes usados por shinigamy19.tech",
+      "Referência do design system — tokens, ícones e componentes usados por shinigamy19.dev",
     "webkit.meta":
       "{icons} ícones · {tags} tags de projeto · {groups} grupos de habilidades — tudo renderizado a partir de fontes de dados ao vivo, nunca uma lista duplicada.",
     "webkit.section.colors": "Tokens de cor",
@@ -512,6 +512,6 @@ export const ui = {
     "webkit.footer.generated":
       "Gerado a partir das fontes de dados do portfólio · Não é um arquivo de design separado",
     "webkit.footer.staticRef": "Referência estática ·",
-    "webkit.footer.backHome": "Voltar ao shinigamy19.tech",
+    "webkit.footer.backHome": "Voltar ao shinigamy19.dev",
   },
 } as const;

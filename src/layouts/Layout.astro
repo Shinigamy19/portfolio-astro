@@ -19,7 +19,7 @@ const { description, title, image = "/og-image.png" } = Astro.props;
 import { getLangFromUrl } from "../i18n/utils";
 
 const lang = getLangFromUrl(Astro.url);
-const siteUrl = Astro.site?.href || "https://shinigamy19.tech";
+const siteUrl = Astro.site?.href || "https://shinigamy19.dev";
 const ogImage = image.startsWith("http") ? image : `${siteUrl}${image}`;
 const locale = lang === "es" ? "es_AR" : lang === "pt" ? "pt_BR" : "en_US";
 ---
